@@ -196,6 +196,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,@anthropic-ai/sdk,anthropic,63610753.0,0,59692097.875,22.020694902439303
 2026-11-08,npm,@anthropic-ai/sdk,anthropic,67664483.0,0,62692560.25,22.62658341861457
 2026-11-15,npm,@anthropic-ai/sdk,anthropic,70671564.0,0,65894548.5,23.167495147304635
+2026-11-22,npm,@anthropic-ai/sdk,anthropic,74960251.0,0,69226762.75,23.395534400571876
 2024-02-25,npm,@confluentinc/kafka-javascript,CFLT,94.0,0,,
 2024-03-03,npm,@confluentinc/kafka-javascript,CFLT,35.0,0,,
 2024-03-10,npm,@confluentinc/kafka-javascript,CFLT,17.0,0,,
@@ -339,6 +340,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,@confluentinc/kafka-javascript,CFLT,1283313.0,0,1247467.375,8.972219946160594
 2026-11-08,npm,@confluentinc/kafka-javascript,CFLT,1276297.0,0,1286157.5,8.721394463792052
 2026-11-15,npm,@confluentinc/kafka-javascript,CFLT,1690242.0,0,1420129.5,9.24260499065087
+2026-11-22,npm,@confluentinc/kafka-javascript,CFLT,1488998.0,0,1434712.5,9.011775788977861
 2018-11-25,npm,@elastic/elasticsearch,ESTC,62.0,0,,
 2018-12-02,npm,@elastic/elasticsearch,ESTC,14.0,0,,
 2018-12-09,npm,@elastic/elasticsearch,ESTC,69.0,0,,
@@ -756,6 +758,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,@elastic/elasticsearch,ESTC,3366903.0,0,3228414.5,1.4090537600348028
 2026-11-08,npm,@elastic/elasticsearch,ESTC,3107165.0,0,3204374.25,1.3482920533998164
 2026-11-15,npm,@elastic/elasticsearch,ESTC,3073817.0,0,3200153.25,1.3147741340718073
+2026-11-22,npm,@elastic/elasticsearch,ESTC,3158260.0,0,3176536.25,1.2772207757015108
 2025-03-23,npm,@google/genai,google-genai,2991.0,0,,
 2025-03-30,npm,@google/genai,google-genai,15567.0,0,,
 2025-04-06,npm,@google/genai,google-genai,34960.0,0,,
@@ -843,6 +846,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,@google/genai,google-genai,29663371.0,0,29735588.75,15.222434579970148
 2026-11-08,npm,@google/genai,google-genai,31633390.0,0,30270761.125,15.911637310647986
 2026-11-15,npm,@google/genai,google-genai,30319113.0,0,30469437.75,17.0415913131125
+2026-11-22,npm,@google/genai,google-genai,34158057.0,0,31443482.75,16.415643458627336
 2023-12-24,npm,@google/generative-ai,google-genai,16609.0,0,,
 2023-12-31,npm,@google/generative-ai,google-genai,13133.0,0,,
 2024-01-07,npm,@google/generative-ai,google-genai,20034.0,0,,
@@ -995,6 +999,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,@google/generative-ai,google-genai,4814052.0,0,4885607.125,3.044053703491402
 2026-11-08,npm,@google/generative-ai,google-genai,4832270.0,0,4874888.625,2.918790063007545
 2026-11-15,npm,@google/generative-ai,google-genai,4925598.0,0,4891206.875,2.7988090099651415
+2026-11-22,npm,@google/generative-ai,google-genai,4746229.0,0,4829537.25,2.521840786605222
 2024-08-18,npm,@huggingface/transformers,transformers,721.0,0,,
 2024-08-25,npm,@huggingface/transformers,transformers,1455.0,0,,
 2024-09-01,npm,@huggingface/transformers,transformers,2369.0,0,,
@@ -1113,6 +1118,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,@huggingface/transformers,transformers,5025220.0,0,4779522.75,28.803701515432593
 2026-11-08,npm,@huggingface/transformers,transformers,4830652.0,0,4783017.0,28.476805509548498
 2026-11-15,npm,@huggingface/transformers,transformers,4845840.0,0,4830424.75,28.16945176216608
+2026-11-22,npm,@huggingface/transformers,transformers,4671657.0,0,4843342.25,27.67146907956466
 2023-12-03,npm,@langchain/core,langchain,27088.0,0,,
 2023-12-10,npm,@langchain/core,langchain,44478.0,0,,
 2023-12-17,npm,@langchain/core,langchain,76820.0,0,,
@@ -1268,6 +1274,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,@langchain/core,langchain,8151778.0,0,8050467.5,3.5101435220802824
 2026-11-08,npm,@langchain/core,langchain,8534326.0,0,8251179.0,3.4644713353584704
 2026-11-15,npm,@langchain/core,langchain,8540895.0,0,8416616.875,3.4927080914596225
+2026-11-22,npm,@langchain/core,langchain,8717048.0,0,8486011.75,3.3918710905330496
 2023-12-17,npm,@mistralai/mistralai,mistralai,1218.0,0,,
 2023-12-24,npm,@mistralai/mistralai,mistralai,4551.0,0,,
 2023-12-31,npm,@mistralai/mistralai,mistralai,3386.0,0,,
@@ -1421,6 +1428,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,@mistralai/mistralai,mistralai,6452181.0,0,7688696.5,24.20047525206796
 2026-11-08,npm,@mistralai/mistralai,mistralai,6669716.0,0,7121971.125,21.73684872128651
 2026-11-15,npm,@mistralai/mistralai,mistralai,6962596.0,0,6869270.25,19.938667875772044
+2026-11-22,npm,@mistralai/mistralai,mistralai,6682501.0,0,6691748.5,18.064118041296222
 2023-03-12,npm,@xenova/transformers,transformers,298.0,0,,
 2023-03-19,npm,@xenova/transformers,transformers,807.0,0,,
 2023-03-26,npm,@xenova/transformers,transformers,721.0,0,,
@@ -1614,6 +1622,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,@xenova/transformers,transformers,618291.0,0,668025.375,2.777361149789581
 2026-11-08,npm,@xenova/transformers,transformers,631398.0,0,651585.75,2.5446656131083687
 2026-11-15,npm,@xenova/transformers,transformers,610954.0,0,633080.625,2.443088187306249
+2026-11-22,npm,@xenova/transformers,transformers,667432.0,0,632018.75,2.427489330086715
 2016-01-10,npm,ai,vercel-ai,25.0,0,,
 2016-01-17,npm,ai,vercel-ai,16.0,0,,
 2016-01-24,npm,ai,vercel-ai,17.0,0,,
@@ -2181,6 +2190,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,ai,vercel-ai,42581470.0,0,39956874.125,9.257347518639907
 2026-11-08,npm,ai,vercel-ai,45288064.0,0,41905734.875,9.14479835826851
 2026-11-15,npm,ai,vercel-ai,45776702.0,0,43617266.875,8.92392813665664
+2026-11-22,npm,ai,vercel-ai,48501198.0,0,45536858.5,8.735914034543178
 2016-01-10,npm,axios,_baseline,14502.0,0,,
 2016-01-17,npm,axios,_baseline,16293.0,0,,
 2016-01-24,npm,axios,_baseline,18687.0,0,,
@@ -2748,6 +2758,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,axios,_baseline,144484005.0,0,145091516.625,1.064489371112335
 2026-11-08,npm,axios,_baseline,144374997.0,0,144884213.625,1.0231888871008148
 2026-11-15,npm,axios,_baseline,143624637.0,0,144331178.375,0.9928396071518761
+2026-11-22,npm,axios,_baseline,150124651.0,0,145652072.5,0.9902143992005696
 2018-03-11,npm,dd-trace,DDOG,66.0,0,,
 2018-03-18,npm,dd-trace,DDOG,12.0,0,,
 2018-03-25,npm,dd-trace,DDOG,2.0,0,,
@@ -3202,6 +3213,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,dd-trace,DDOG,14665274.0,0,13555021.125,2.3909731896518567
 2026-11-08,npm,dd-trace,DDOG,14664645.0,0,14014178.625,2.4149557939558317
 2026-11-15,npm,dd-trace,DDOG,14126765.0,0,14317143.125,2.385160574516323
+2026-11-22,npm,dd-trace,DDOG,15306668.0,0,14690838.0,2.390091942633409
 2021-10-10,npm,express,_baseline,18185942.0,0,,
 2021-10-17,npm,express,_baseline,17840951.0,0,,
 2021-10-24,npm,express,_baseline,18421268.0,0,,
@@ -3469,6 +3481,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,express,_baseline,194960085.0,0,187057978.75,2.707768468883251
 2026-11-08,npm,express,_baseline,196494336.0,0,192248851.5,2.7812703385863116
 2026-11-15,npm,express,_baseline,198122501.0,0,195812119.0,2.8337962466736215
+2026-11-22,npm,express,_baseline,209772988.0,0,199837477.5,2.8871079371485187
 2023-03-26,npm,langchain,langchain,15397.0,0,,
 2023-04-02,npm,langchain,langchain,27405.0,0,,
 2023-04-09,npm,langchain,langchain,40101.0,0,,
@@ -3660,6 +3673,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,langchain,langchain,4055159.0,0,4026156.75,2.34368060871553
 2026-11-08,npm,langchain,langchain,4057554.0,0,4095180.875,2.340227635227364
 2026-11-15,npm,langchain,langchain,4015748.0,0,4113601.75,2.310840470693529
+2026-11-22,npm,langchain,langchain,4172574.0,0,4075258.75,2.2706291869671897
 2023-07-30,npm,llamaindex,llama-index,795.0,0,,
 2023-08-06,npm,llamaindex,llama-index,559.0,0,,
 2023-08-13,npm,llamaindex,llama-index,848.0,0,,
@@ -3833,6 +3847,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,llamaindex,llama-index,168296.0,0,176973.25,2.8080670062885638
 2026-11-08,npm,llamaindex,llama-index,188208.0,0,175675.0,2.8280092390830647
 2026-11-15,npm,llamaindex,llama-index,189961.0,0,180441.875,2.990686320585194
+2026-11-22,npm,llamaindex,llama-index,189043.0,0,183877.0,3.056967925204777
 2016-01-10,npm,lodash,_baseline,4165150.0,0,,
 2016-01-17,npm,lodash,_baseline,4898212.0,0,,
 2016-01-24,npm,lodash,_baseline,5221688.0,0,,
@@ -4400,6 +4415,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,lodash,_baseline,204687288.0,0,203243853.125,1.580166999234756
 2026-11-08,npm,lodash,_baseline,203621096.0,0,204296612.75,1.5891119693595632
 2026-11-15,npm,lodash,_baseline,202579418.0,0,204518602.75,1.6084468468074125
+2026-11-22,npm,lodash,_baseline,211573812.0,0,205615403.5,1.6639341297569303
 2016-01-10,npm,mongodb,MDB,345296.0,0,,
 2016-01-17,npm,mongodb,MDB,338696.0,0,,
 2016-01-24,npm,mongodb,MDB,356760.0,0,,
@@ -4967,6 +4983,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,mongodb,MDB,20978310.0,0,20195377.625,1.5480882897660337
 2026-11-08,npm,mongodb,MDB,21342868.0,0,20791084.375,1.615972836193563
 2026-11-15,npm,mongodb,MDB,21533427.0,0,21243018.5,1.6548190538308365
+2026-11-22,npm,mongodb,MDB,22688671.0,0,21635819.0,1.6574862090161835
 2023-09-24,npm,ollama,ollama,83.0,0,,
 2023-10-01,npm,ollama,ollama,17.0,0,,
 2023-10-08,npm,ollama,ollama,13.0,0,,
@@ -5132,6 +5149,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,ollama,ollama,1101814.0,0,1002401.625,2.2129235505568277
 2026-11-08,npm,ollama,ollama,1302840.0,0,1104966.625,2.6337426213065425
 2026-11-15,npm,ollama,ollama,1187628.0,0,1163990.375,2.841758427638446
+2026-11-22,npm,ollama,ollama,1256768.0,0,1212262.5,2.6569776737367
 2020-07-19,npm,openai,openai,5.0,0,,
 2020-07-26,npm,openai,openai,14.0,0,,
 2020-08-02,npm,openai,openai,3.0,0,,
@@ -5463,6 +5481,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,openai,openai,55441063.0,0,53760585.0,6.3013470539942045
 2026-11-08,npm,openai,openai,57338964.0,0,55089215.75,6.370958571753085
 2026-11-15,npm,openai,openai,58843658.0,0,56630278.875,6.5259992557098485
+2026-11-22,npm,openai,openai,62533826.0,0,58539377.75,6.607589964216396
 2016-01-10,npm,react,_baseline,245036.0,0,,
 2016-01-17,npm,react,_baseline,269427.0,0,,
 2016-01-24,npm,react,_baseline,252472.0,0,,
@@ -6030,6 +6049,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,react,_baseline,243715739.0,0,238375852.25,3.9098367395781084
 2026-11-08,npm,react,_baseline,252579442.0,0,244607959.25,3.941260914716718
 2026-11-15,npm,react,_baseline,260880973.0,0,250681533.25,3.989434800091739
+2026-11-22,npm,react,_baseline,275732766.0,0,258227230.0,4.069040505955855
 2017-03-19,npm,snowflake-sdk,SNOW,36.0,0,,
 2017-03-26,npm,snowflake-sdk,SNOW,34.0,0,,
 2017-04-02,npm,snowflake-sdk,SNOW,23.0,0,,
@@ -6535,6 +6555,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,snowflake-sdk,SNOW,3571481.0,0,3429161.375,2.6403518363458067
 2026-11-08,npm,snowflake-sdk,SNOW,3653811.0,0,3519054.25,2.704776550884095
 2026-11-15,npm,snowflake-sdk,SNOW,3613670.0,0,3598681.125,2.7932082222622765
+2026-11-22,npm,snowflake-sdk,SNOW,3689178.0,0,3632035.0,2.8360363733435006
 2016-01-10,npm,typescript,_baseline,174369.0,0,,
 2016-01-17,npm,typescript,_baseline,210303.0,0,,
 2016-01-24,npm,typescript,_baseline,178700.0,0,,
@@ -7102,6 +7123,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,typescript,_baseline,400973874.0,0,388855365.0,2.899850043382287
 2026-11-08,npm,typescript,_baseline,417554497.0,0,400121775.875,2.9859627320065987
 2026-11-15,npm,typescript,_baseline,427220745.0,0,411212107.125,3.0673831913988296
+2026-11-22,npm,typescript,_baseline,450984480.0,0,424183399.0,3.14905310307949
 2016-01-10,npm,wrangler,NET,9.0,0,,
 2016-01-17,npm,wrangler,NET,14.0,0,,
 2016-01-24,npm,wrangler,NET,4.0,0,,
@@ -7669,6 +7691,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,npm,wrangler,NET,38874631.0,0,35689080.25,17.29789564931838
 2026-11-08,npm,wrangler,NET,42293673.0,0,38249590.875,18.239895708589675
 2026-11-15,npm,wrangler,NET,47071832.0,0,41289772.25,19.374898347003853
+2026-11-22,npm,wrangler,NET,49266547.0,0,44376670.75,20.323151181216055
 2026-04-19,pypi,anthropic,anthropic,24687068.0,0,,
 2026-04-26,pypi,anthropic,anthropic,28145573.0,0,,
 2026-05-03,pypi,anthropic,anthropic,27993876.0,0,,
@@ -7700,6 +7723,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,anthropic,anthropic,47482689.0,0,44076399.5,
 2026-11-08,pypi,anthropic,anthropic,50413636.0,0,46250169.0,
 2026-11-15,pypi,anthropic,anthropic,49439655.0,0,48028257.75,
+2026-11-22,pypi,anthropic,anthropic,50961455.0,0,49574358.75,
 2026-04-19,pypi,confluent-kafka,CFLT,13244199.0,0,,
 2026-04-26,pypi,confluent-kafka,CFLT,13027127.0,0,,
 2026-05-03,pypi,confluent-kafka,CFLT,12818249.0,0,,
@@ -7731,6 +7755,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,confluent-kafka,CFLT,10811225.0,0,10413459.0,
 2026-11-08,pypi,confluent-kafka,CFLT,10922788.0,0,10611188.25,
 2026-11-15,pypi,confluent-kafka,CFLT,10697880.0,0,10748924.25,
+2026-11-22,pypi,confluent-kafka,CFLT,11045686.0,0,10869394.75,
 2026-04-19,pypi,databricks-sdk,databricks,25239175.0,0,,
 2026-04-26,pypi,databricks-sdk,databricks,25756946.0,0,,
 2026-05-03,pypi,databricks-sdk,databricks,24977143.0,0,,
@@ -7762,6 +7787,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,databricks-sdk,databricks,19914828.0,0,19670663.5,
 2026-11-08,pypi,databricks-sdk,databricks,20434602.0,0,19686106.5,
 2026-11-15,pypi,databricks-sdk,databricks,20652908.0,0,20075791.0,
+2026-11-22,pypi,databricks-sdk,databricks,20973812.0,0,20494037.5,
 2026-04-19,pypi,databricks-sql-connector,databricks,19587284.0,0,,
 2026-04-26,pypi,databricks-sql-connector,databricks,22174598.0,0,,
 2026-05-03,pypi,databricks-sql-connector,databricks,33590311.0,0,,
@@ -7793,6 +7819,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,databricks-sql-connector,databricks,8835191.0,0,8720928.5,
 2026-11-08,pypi,databricks-sql-connector,databricks,8926915.0,0,8704527.5,
 2026-11-15,pypi,databricks-sql-connector,databricks,8652710.0,0,8775368.25,
+2026-11-22,pypi,databricks-sql-connector,databricks,9012382.0,0,8856799.5,
 2026-04-19,pypi,datadog,DDOG,16117424.0,0,,
 2026-04-26,pypi,datadog,DDOG,16480819.0,0,,
 2026-05-03,pypi,datadog,DDOG,17166776.0,0,,
@@ -7824,6 +7851,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,datadog,DDOG,13118547.0,0,12529783.25,
 2026-11-08,pypi,datadog,DDOG,13581629.0,0,12852636.25,
 2026-11-15,pypi,datadog,DDOG,13557406.0,0,13272733.0,
+2026-11-22,pypi,datadog,DDOG,13644792.0,0,13475593.5,
 2026-04-19,pypi,ddtrace,DDOG,8222183.0,0,,
 2026-04-26,pypi,ddtrace,DDOG,9134073.0,0,,
 2026-05-03,pypi,ddtrace,DDOG,9131321.0,0,,
@@ -7855,6 +7883,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,ddtrace,DDOG,11318266.0,0,10495661.5,
 2026-11-08,pypi,ddtrace,DDOG,11776748.0,0,10811405.25,
 2026-11-15,pypi,ddtrace,DDOG,10988106.0,0,11152428.0,
+2026-11-22,pypi,ddtrace,DDOG,11473795.0,0,11389228.75,
 2026-04-19,pypi,elasticsearch,ESTC,12230760.0,0,,
 2026-04-26,pypi,elasticsearch,ESTC,12213265.0,0,,
 2026-05-03,pypi,elasticsearch,ESTC,12891307.0,0,,
@@ -7886,6 +7915,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,elasticsearch,ESTC,8412470.0,0,8188154.75,
 2026-11-08,pypi,elasticsearch,ESTC,8397373.0,0,8305445.5,
 2026-11-15,pypi,elasticsearch,ESTC,8257457.0,0,8352269.5,
+2026-11-22,pypi,elasticsearch,ESTC,8184050.0,0,8312837.5,
 2026-04-19,pypi,google-genai,google-genai,50265274.0,0,,
 2026-04-26,pypi,google-genai,google-genai,50452219.0,0,,
 2026-05-03,pypi,google-genai,google-genai,47411679.0,0,,
@@ -7917,6 +7947,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,google-genai,google-genai,38110068.0,0,36690140.25,
 2026-11-08,pypi,google-genai,google-genai,38426138.0,0,37679640.75,
 2026-11-15,pypi,google-genai,google-genai,39688328.0,0,38578166.5,
+2026-11-22,pypi,google-genai,google-genai,40762542.0,0,39246769.0,
 2026-04-19,pypi,google-generativeai,google-genai,3736414.0,0,,
 2026-04-26,pypi,google-generativeai,google-genai,3835286.0,0,,
 2026-05-03,pypi,google-generativeai,google-genai,4078233.0,0,,
@@ -7948,6 +7979,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,google-generativeai,google-genai,2275640.0,0,2061049.75,
 2026-11-08,pypi,google-generativeai,google-genai,2380898.0,0,2178838.75,
 2026-11-15,pypi,google-generativeai,google-genai,1724973.0,0,2090229.0,
+2026-11-22,pypi,google-generativeai,google-genai,1683681.0,0,2016298.0,
 2026-04-19,pypi,langchain,langchain,54859240.0,0,,
 2026-04-26,pypi,langchain,langchain,55425674.0,0,,
 2026-05-03,pypi,langchain,langchain,54923609.0,0,,
@@ -7979,6 +8011,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,langchain,langchain,36815315.0,0,36894679.5,
 2026-11-08,pypi,langchain,langchain,35271689.0,0,36712117.5,
 2026-11-15,pypi,langchain,langchain,35953584.0,0,36393650.5,
+2026-11-22,pypi,langchain,langchain,37486084.0,0,36381668.0,
 2026-04-19,pypi,langchain-core,langchain,25548465.0,0,,
 2026-04-26,pypi,langchain-core,langchain,24552485.0,0,,
 2026-05-03,pypi,langchain-core,langchain,23011741.0,0,,
@@ -8010,6 +8043,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,langchain-core,langchain,37070224.0,0,36223242.75,
 2026-11-08,pypi,langchain-core,langchain,36608580.0,0,36673447.75,
 2026-11-15,pypi,langchain-core,langchain,36841455.0,0,36867631.25,
+2026-11-22,pypi,langchain-core,langchain,38608061.0,0,37282080.0,
 2026-04-19,pypi,llama-index,llama-index,2134981.0,0,,
 2026-04-26,pypi,llama-index,llama-index,2540242.0,0,,
 2026-05-03,pypi,llama-index,llama-index,2464022.0,0,,
@@ -8041,6 +8075,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,llama-index,llama-index,413417.0,0,540342.75,
 2026-11-08,pypi,llama-index,llama-index,411755.0,0,477227.25,
 2026-11-15,pypi,llama-index,llama-index,404070.0,0,416154.5,
+2026-11-22,pypi,llama-index,llama-index,403864.0,0,408276.5,
 2026-04-19,pypi,llama-index-core,llama-index,1510485.0,0,,
 2026-04-26,pypi,llama-index-core,llama-index,1690971.0,0,,
 2026-05-03,pypi,llama-index-core,llama-index,1727474.0,0,,
@@ -8072,6 +8107,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,llama-index-core,llama-index,1355913.0,0,1412657.25,
 2026-11-08,pypi,llama-index-core,llama-index,1272386.0,0,1352868.75,
 2026-11-15,pypi,llama-index-core,llama-index,1318654.0,0,1316843.75,
+2026-11-22,pypi,llama-index-core,llama-index,1346104.0,0,1323264.25,
 2026-04-19,pypi,mistralai,mistralai,6239797.0,0,,
 2026-04-26,pypi,mistralai,mistralai,7466885.0,0,,
 2026-05-03,pypi,mistralai,mistralai,7411019.0,0,,
@@ -8103,6 +8139,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,mistralai,mistralai,3086172.0,0,3257940.75,
 2026-11-08,pypi,mistralai,mistralai,3583666.0,0,3379669.25,
 2026-11-15,pypi,mistralai,mistralai,3163436.0,0,3357770.25,
+2026-11-22,pypi,mistralai,mistralai,3220932.0,0,3263551.5,
 2026-04-19,pypi,numpy,_baseline,208971222.0,0,,
 2026-04-26,pypi,numpy,_baseline,221634068.0,0,,
 2026-05-03,pypi,numpy,_baseline,217754818.0,0,,
@@ -8134,6 +8171,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,numpy,_baseline,255538500.0,0,233964110.0,
 2026-11-08,pypi,numpy,_baseline,271443110.0,0,248666996.0,
 2026-11-15,pypi,numpy,_baseline,262418528.0,0,255584302.0,
+2026-11-22,pypi,numpy,_baseline,270376221.0,0,264944089.75,
 2026-04-19,pypi,ollama,ollama,2801407.0,0,,
 2026-04-26,pypi,ollama,ollama,2710461.0,0,,
 2026-05-03,pypi,ollama,ollama,2596615.0,0,,
@@ -8165,6 +8203,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,ollama,ollama,2950364.0,0,2916148.75,
 2026-11-08,pypi,ollama,ollama,3251180.0,0,2981187.25,
 2026-11-15,pypi,ollama,ollama,2923652.0,0,2968626.0,
+2026-11-22,pypi,ollama,ollama,2823031.0,0,2987056.75,
 2026-04-19,pypi,openai,openai,61229965.0,0,,
 2026-04-26,pypi,openai,openai,67072252.0,0,,
 2026-05-03,pypi,openai,openai,70260710.0,0,,
@@ -8196,6 +8235,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,openai,openai,86494996.0,0,81943267.5,
 2026-11-08,pypi,openai,openai,92006831.0,0,85910328.0,
 2026-11-15,pypi,openai,openai,88891531.0,0,87811496.5,
+2026-11-22,pypi,openai,openai,93708497.0,0,90275463.75,
 2026-04-19,pypi,pymongo,MDB,22085808.0,0,,
 2026-04-26,pypi,pymongo,MDB,23327941.0,0,,
 2026-05-03,pypi,pymongo,MDB,22704740.0,0,,
@@ -8227,6 +8267,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,pymongo,MDB,17273636.0,0,16350881.5,
 2026-11-08,pypi,pymongo,MDB,17062185.0,0,16627415.75,
 2026-11-15,pypi,pymongo,MDB,17733216.0,0,17066450.5,
+2026-11-22,pypi,pymongo,MDB,18250243.0,0,17579820.0,
 2026-04-19,pypi,requests,_baseline,358385808.0,0,,
 2026-04-26,pypi,requests,_baseline,354745986.0,0,,
 2026-05-03,pypi,requests,_baseline,336504465.0,0,,
@@ -8258,6 +8299,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,requests,_baseline,356949658.0,0,328159474.25,
 2026-11-08,pypi,requests,_baseline,357450665.0,0,339863267.5,
 2026-11-15,pypi,requests,_baseline,342580331.0,0,346292245.5,
+2026-11-22,pypi,requests,_baseline,348820878.0,0,351450383.0,
 2026-04-19,pypi,setuptools,_baseline,319594291.0,0,,
 2026-04-26,pypi,setuptools,_baseline,323839623.0,0,,
 2026-05-03,pypi,setuptools,_baseline,290178212.0,0,,
@@ -8289,6 +8331,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,setuptools,_baseline,266794305.0,0,247654359.0,
 2026-11-08,pypi,setuptools,_baseline,258635228.0,0,255834411.5,
 2026-11-15,pypi,setuptools,_baseline,255860244.0,0,261860645.25,
+2026-11-22,pypi,setuptools,_baseline,262288318.0,0,260894523.75,
 2026-04-19,pypi,snowflake-connector-python,SNOW,39256950.0,0,,
 2026-04-26,pypi,snowflake-connector-python,SNOW,39342748.0,0,,
 2026-05-03,pypi,snowflake-connector-python,SNOW,38995760.0,0,,
@@ -8320,6 +8363,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,snowflake-connector-python,SNOW,25502422.0,0,25013588.25,
 2026-11-08,pypi,snowflake-connector-python,SNOW,25483428.0,0,25227582.5,
 2026-11-15,pypi,snowflake-connector-python,SNOW,24575504.0,0,25209318.5,
+2026-11-22,pypi,snowflake-connector-python,SNOW,24914897.0,0,25119062.75,
 2026-04-19,pypi,transformers,transformers,29294056.0,0,,
 2026-04-26,pypi,transformers,transformers,34074596.0,0,,
 2026-05-03,pypi,transformers,transformers,38852031.0,0,,
@@ -8351,6 +8395,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,transformers,transformers,29221621.0,0,26025392.0,
 2026-11-08,pypi,transformers,transformers,28673463.0,0,27121498.25,
 2026-11-15,pypi,transformers,transformers,27730890.0,0,27841207.0,
+2026-11-22,pypi,transformers,transformers,27568516.0,0,28298622.5,
 2026-04-19,pypi,urllib3,_baseline,370269126.0,0,,
 2026-04-26,pypi,urllib3,_baseline,368153357.0,0,,
 2026-05-03,pypi,urllib3,_baseline,349753975.0,0,,
@@ -8382,6 +8427,7 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,urllib3,_baseline,384252481.0,0,354878065.5,
 2026-11-08,pypi,urllib3,_baseline,383215588.0,0,366072229.25,
 2026-11-15,pypi,urllib3,_baseline,367427198.0,0,372355341.5,
+2026-11-22,pypi,urllib3,_baseline,374661150.0,0,377389104.25,
 2026-04-19,pypi,vllm,vllm,3103227.0,0,,
 2026-04-26,pypi,vllm,vllm,1336823.0,0,,
 2026-05-03,pypi,vllm,vllm,1290180.0,0,,
@@ -8413,3 +8459,4 @@ week,registry,package,entity,downloads,imputed_days,ma4,yoy
 2026-11-01,pypi,vllm,vllm,695150.0,0,527429.5,
 2026-11-08,pypi,vllm,vllm,657930.0,0,575413.75,
 2026-11-15,pypi,vllm,vllm,582017.0,0,614972.5,
+2026-11-22,pypi,vllm,vllm,681792.0,0,654222.25,

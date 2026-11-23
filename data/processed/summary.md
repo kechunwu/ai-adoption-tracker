@@ -1,7 +1,8 @@
-<!-- generated 2026-11-16 by claude-haiku-5-5 from what_moved.csv -->
-**Week ending 2026-11-15**
+<!-- generated 2026-11-23 by claude-haiku-5-5 from what_moved.csv -->
+**Week ending 2026-11-22**
 
-- **Largest weekly moves:** Confluent's kafka-javascript rose +32.4% week over week (+31.4% vs. the prior 4-week average), and google-generativeai (PyPI) fell -27.5% (-20.8% vs. the prior 4-week average).
-- **Year-over-year, relative to baseline:** Hugging Face Transformers (+754.0%), Anthropic SDK (+607.6%), and Cloudflare wrangler (+496.5%) lead. MongoDB (-22.3%) and Elastic (-32.2%) trail the baseline basket.
-- **npm caveat:** Raw npm YoY is inflated registry-wide in 2026, so the baseline-adjusted column is the better comparison for npm packages.
-- **Small moves:** Changes under about 2% (e.g., Hugging Face +0.3%, Google Gen AI SDK npm -4.2% wow) may reflect noise such as CI bots or holidays. Single-week changes should be read cautiously.
+- Week ending 2026-11-22: most tracked packages rose week over week, led by Google's @google/genai (+12.7%) and vLLM on PyPI (+17.1%).
+- Google's google-generativeai on PyPI fell 2.4% week over week and 19.4% versus its prior 4-week average, the largest decline in the table.
+- On a baseline-adjusted basis (yoy_vs_baseline), Hugging Face Transformers (+725.1%), Anthropic's SDK (+602.0%), and Cloudflare's wrangler (+513.6%) show the strongest year-over-year growth relative to mature packages; MongoDB (-23.5%) and Elastic (-34.5%) trail the baseline.
+- Raw npm year-over-year figures are inflated registry-wide in 2026, so the baseline-adjusted column is the more comparable measure for npm packages.
+- Weekly download counts are noisy due to CI bots and holidays; single-week moves of a few percent should not be read as trends.
