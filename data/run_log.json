@@ -1,13 +1,13 @@
 {
-  "started": "2026-11-23T19:14:02Z",
+  "started": "2026-11-30T20:13:24Z",
   "steps": {
     "npm": {
       "ok": true,
-      "rows": 91517
+      "rows": 91678
     },
     "pypi": {
       "ok": true,
-      "rows": 5496
+      "rows": 5664
     },
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "github": {
       "ok": true,
-      "rows": 100
+      "rows": 125
     },
     "sec": {
       "ok": true,
@@ -34,5 +34,5 @@
       "rows": 1
     }
   },
-  "finished": "2026-11-23T19:17:15Z"
+  "finished": "2026-11-30T20:16:20Z"
 }
