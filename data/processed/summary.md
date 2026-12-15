@@ -1,8 +1,8 @@
-<!-- generated 2026-12-07 by claude-haiku-5-5 from what_moved.csv -->
-**Week ending 2026-12-06**
+<!-- generated 2026-12-15 by claude-haiku-5-5 from what_moved.csv -->
+**Week ending 2026-12-13**
 
-- Week ending 2026-12-06: 14 npm packages shown across AI SDKs and data-infrastructure tools. Every package in the table shows positive week-over-week change, ranging from +7.9% (Mistral AI) to +38.6% (Snowflake).
-- Largest yoy_vs_baseline gains: Anthropic SDK (+612.5%), Cloudflare wrangler (+548.8%), and Hugging Face @huggingface/transformers (+667.7%). These are measured against the mature-package basket, which strips out registry-wide growth.
-- Several packages trail the baseline year over year: MongoDB (-22.8%) and Elastic (-35.4%) show negative yoy_vs_baseline, while Datadog dd-trace (+1.4%) and Hugging Face @xenova/transformers (+5.9%) are roughly flat.
-- The @xenova/transformers package is one of the few with a low baseline-adjusted gain relative to its raw YoY figure, so raw npm YoY alone overstates its growth.
-- Weekly download counts are noisy due to CI bots and holidays; single-week moves of this size should be read with caution.
+- Week ending 2026-12-13 shows broad week-over-week gains across most tracked packages, with PyPI packages Ollama (+13.0%) and LangChain (+12.0%) leading the week's moves.
+- Mistral AI's npm package fell sharply this week (-25.1% wow, -22.8% vs prior 4-week average), though it remains +354.1% above baseline on a YoY basis.
+- On a baseline-adjusted YoY basis, Hugging Face Transformers (+649.1%), Anthropic SDK (+610.9%), and Google Gen AI SDK (+376.6%) show the strongest relative growth; Ollama npm (-25.8%), MongoDB (-22.3%), and Elastic (-35.7%) trail the baseline.
+- Raw npm YoY figures are inflated registry-wide in 2026, so baseline-adjusted values are the more comparable measure for npm packages.
+- Weekly download counts are noisy due to CI bots and holiday effects; single-week moves of a few percent should not be read as trends.
